@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply text-[#f8f8f2] bg-[#282a36];
+  }
+}
+
+@layer components {
+  .btn {
+    @apply px-4 py-2 rounded-lg font-medium transition-colors duration-200;
+  }
+  
+  .btn-primary {
+    @apply bg-[#bd93f9] text-[#282a36] hover:bg-[#8be9fd];
+  }
+  
+  .btn-secondary {
+    @apply bg-[#44475a] text-[#f8f8f2] hover:bg-[#6272a4];
+  }
+  
+  .card {
+    @apply bg-[#44475a] rounded-lg shadow-md p-6;
+  }
+}
